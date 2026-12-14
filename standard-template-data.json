@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-12-08T07:13:40.011166769Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-12-14T02:21:16.894268613Z",
     "templateType": "trip_j",
     "propertyId": "09cc6dba-2b67-4d05-8e24-83ceb3f7a10e",
     "homepageId": "01a2302f-6049-7d92-b20b-d4cb65861b22"
@@ -16,7 +16,7 @@
     "latitude": 36.5315999987571,
     "longitude": 126.337142640251,
     "contactPhone": [
-      "070-4376-6486"
+      "010-9273-0515"
     ],
     "contactEmail": "",
     "checkin": "15:00",
@@ -10547,7 +10547,8 @@
       ],
       "footer": {
         "ruralStayMark": null,
-        "ruralStayMarks": [ ]
+        "ruralStayMarks": [ ],
+        "partnerPhoneExposed": true
       }
     }
   }
