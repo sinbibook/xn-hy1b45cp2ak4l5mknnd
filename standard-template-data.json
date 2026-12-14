@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-14T02:21:16.894268613Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-14T08:32:11.756444482Z",
     "templateType": "trip_j",
     "propertyId": "09cc6dba-2b67-4d05-8e24-83ceb3f7a10e",
     "homepageId": "01a2302f-6049-7d92-b20b-d4cb65861b22"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "xn--hy1b45cp2ak4l5mknnd.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1085985",
     "ybsId": "68365",
     "tripPropertyId": "4749",
     "partnerType": "distributor_a",
@@ -75,9 +75,9 @@
       {
         "id": "b0d1d625-d79d-4c30-b8e9-cea21d4bcff0",
         "name": "개별수영장",
-        "description": "프라이빗한 물놀이를 즐겨보세요!\n\n* 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
+        "description": "",
         "usageGuide": "- 이용 객실: 일부객실\n※ 실내수영장 미온수 취소는 최소 1일 전 연락 필수 (당일 취소 불가). 1일전 취소연락 없으면 미온수로 자동준비됩니다.\n※ 운영 계절: 사계절\n※ 온도: 미온수 28℃~30℃ 10월 29c - 32c \n- 이용 요금: (10월~11월) 70,000원 / (12월~3월) 100,000원 / (4월~5월) 70,000원 /(6월~9월) 50,000원 (1박기준/현장결제)\n※ 냉수 이용 시 : 25,000원 (1일전 연락 시에만)\n※ 연박 시 연박당 미온수 이용요금 부과\n※ 이용 시간: 입실시부터 ~ 퇴실전까지\n- 수영장 크기: 3m/7m/1m (대형온수풀빌라)\n- 이용 복장: 수영복, 래쉬가드 필수\n※ 음식물 반입불가\n※ 당일 예약 시 미온수 이용 불가할 수 있음\n※ 보행기 튜브 및 튜브, 구명조끼 등 개인 지참",
-        "displayOrder": 1,
+        "displayOrder": 0,
         "images": [
           {
             "id": "01a2302f-51a2-7bdb-b5b4-99c4ba539f5e",
@@ -106,9 +106,42 @@
         ]
       },
       {
+        "id": "64c019b8-d993-4c93-acb4-1f55cd948ef1",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 바베큐 형태: 1층 객실은 1층 바비큐장 / 201호 전객실은 옥상 단독 개별바비큐장 이용\n- 제공 구성: 숯+그릴+집게+가위+상비닐+토치\n- 이용 요금: 4인 기준 30,000원 (1인 추가 시 5,000원씩 부과/숯 추가 무료제공)(1박기준/현장결제)\n※ 이용 시간: 입실 후부터\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 숯/그릴 개인그릴지참 및 사용불가",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a2302f-5290-789e-9c79-5af04271e5f0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-fqcqw7ub5l.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-524e-7e73-8422-a44a3bbbb3fd",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-8993vlkspg.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-525c-70c2-8b05-3dc3c44d8b4d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-677pwqfq7f.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
         "id": "6fd82626-c37d-4e4c-8a9a-09f2ccfde124",
         "name": "애견동반",
-        "description": "사랑하는 반려견과 함께하는 여행!\n함께 추억을 만들어보세요.\n\n* 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
+        "description": "",
         "usageGuide": "- 애견 동반가능 객실: 2동101호, 2동201호, 3동101호, 3동201호, 4동201호\n- 이용 요금: 1마리당 20,000원 (1박기준/현장결제)\n- 제한 사항: 반려견 및 반려묘 가능, 10K이상 불가\n- 애견 비품: 지참 필요\n※ 시 바견, 진돗개, 허스키, 리트리버종 입실 불가\n※ 10kg이상 견종 입실 및 예약불가\n※ 수영장 객실은 애견 입실불가로 사전에 펜션으로 연락부탁드립니다.",
         "displayOrder": 2,
         "images": [
@@ -139,166 +172,12 @@
         ]
       },
       {
-        "id": "64c019b8-d993-4c93-acb4-1f55cd948ef1",
-        "name": "개별바베큐",
-        "description": "사계절 내내 즐기는 바베큐 파티!\n\n* 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "- 이용 객실: 전 객실\n- 바베큐 형태: 1층 객실은 1층 바비큐장 / 201호 전객실은 옥상 단독 개별바비큐장 이용\n- 제공 구성: 숯+그릴+집게+가위+상비닐+토치\n- 이용 요금: 4인 기준 30,000원 (1인 추가 시 5,000원씩 부과/숯 추가 무료제공)(1박기준/현장결제)\n※ 이용 시간: 입실 후부터\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 숯/그릴 개인그릴지참 및 사용불가",
-        "displayOrder": 3,
-        "images": [
-          {
-            "id": "01a2302f-5290-789e-9c79-5af04271e5f0",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-fqcqw7ub5l.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-524e-7e73-8422-a44a3bbbb3fd",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-8993vlkspg.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-525c-70c2-8b05-3dc3c44d8b4d",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/64c019b8-d993-4c93-acb4-1f55cd948ef1/main/1796104736610-677pwqfq7f.jpg",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
-        "id": "01a2302f-4c2c-7c29-9e9c-621362a12334",
-        "name": "야외수영장",
-        "description": "무더운 여름 신나는 물놀이를 즐겨보세요!\n\n* 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "",
-        "displayOrder": 4,
-        "images": [
-          {
-            "id": "01a2302f-5a31-7f6e-8397-0aab823b537b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104738765-q82ea6e9pv.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5a14-7697-b539-2b6d01d9282a",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104738770-vt03jgm7uq.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5b3d-7258-90a9-7b1e35de64ce",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104738921-n6cd0pu6h1.jpg",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5aea-71f3-9cb4-06345a67281b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739130-l09eso787j.jpg",
-            "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5c05-75c0-a713-3840443a1f13",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739140-q62opvupnw.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5b43-7d23-b6ae-67a1ef34b562",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739312-zf0zf2f0hm.jpg",
-            "sortOrder": 5,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5c9f-73e9-a821-d808b3584215",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739427-5n35f3dt9t.jpg",
-            "sortOrder": 6,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5c8d-7b76-a6e4-12e7ff636b67",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739476-kayxikfkut.jpg",
-            "sortOrder": 7,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5ce8-798d-9d4f-7e19806f0b33",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739667-5tux5sugoq.jpg",
-            "sortOrder": 8,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5e4d-74c7-a780-5bbbcd468d10",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739733-lykr81eqko.jpg",
-            "sortOrder": 9,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5e5c-7c45-8dac-bde267a88c92",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739755-maz9aknc4n.jpg",
-            "sortOrder": 10,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5e83-7a6f-b8b2-aec03ae9f683",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104739930-dw7cgwv0l1.jpg",
-            "sortOrder": 11,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-6000-7509-af6b-2748615e8938",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2302f-4c2c-7c29-9e9c-621362a12334/main/1796104740127-qg116o3abx.jpg",
-            "sortOrder": 12,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "dff28be7-60ca-48bd-8247-e9375503a43a",
         "name": "편의 및 주변 시설",
-        "description": "[밧개해변]\n조금만 걸음을 옮기면 마주하는 바다 풍경이\n일상의 흐름을 잠시 멈추게 합니다.\n잔잔한 바람과 함께 여유로운 시간을 느껴보세요.\n\n[갯벌체험]\n자연을 가까이에서 마주하는 순간 속에서\n소소한 즐거움을 발견할 수 있습니다.\n평소와는 다른 하루를 경험해보세요.\n\n[서비스]\n머무는 모든 순간이 편안하게 이어질 수 있도록\n세심한 준비로 공간의 완성도를 더했습니다.\n부담 없이 쉬어갈 수 있는 시간을 제공합니다.\n\n* 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
+        "description": "[밧개해변]\n조금만 걸음을 옮기면 마주하는 바다 풍경이\n일상의 흐름을 잠시 멈추게 합니다.\n잔잔한 바람과 함께 여유로운 시간을 느껴보세요.\n\n[갯벌체험]\n자연을 가까이에서 마주하는 순간 속에서\n소소한 즐거움을 발견할 수 있습니다.\n평소와는 다른 하루를 경험해보세요.",
         "usageGuide": "- OTT 이용 가능\n※ 넷플릭스, 유튜브 이용 가능\n※ OTT 개인계정 필요\n- 엘레베이터 미보유\n- 와이파이 보유\n- 양념류 7가지 무료제공\n※ 소금, 설탕, 식초, 식용유, 참기름, 다시다, 후추\n※ 관리실에 비치되어 있습니다.\n- 편의점: 이마트24 태안삼봉점(차량 2분)\n- 마트: 안면도 하나로마트 (차량5분 내외)",
-        "displayOrder": 5,
+        "displayOrder": 4,
         "images": [
-          {
-            "id": "01a2302f-586d-79de-8812-b259c5672055",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738267-qnjszp8pvv.webp",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
           {
             "id": "01a2302f-55ae-701a-bff4-118f450da6b8",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737424-yx6td0srue.jpg",
@@ -310,7 +189,7 @@
           {
             "id": "01a2302f-5787-74d2-afbf-c39a97a6c21d",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738132-rnz6c7o0y3.jpg",
-            "sortOrder": 0,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -318,30 +197,6 @@
           {
             "id": "01a2302f-586e-7879-9949-5a4b77362022",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738240-7ymtay9zt9.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-55b0-7005-a328-6f537949027d",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737659-szaq7qdxy4.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5768-7b04-a983-4113a6bc4bcf",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738270-asfdfmqixw.webp",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a2302f-5594-7f3f-8940-179960e09936",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737619-h3cf2v0umj.webp",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
@@ -350,15 +205,23 @@
           {
             "id": "01a2302f-574c-71ba-8948-1b21359fbce5",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738246-txwr4tguyi.jpg",
-            "sortOrder": 2,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2302f-5997-7dcd-ba22-7e6c71bca0ed",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738684-72fak9hcfp.webp",
-            "sortOrder": 2,
+            "id": "01a2302f-55b0-7005-a328-6f537949027d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737659-szaq7qdxy4.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-5594-7f3f-8940-179960e09936",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737619-h3cf2v0umj.webp",
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -366,7 +229,7 @@
           {
             "id": "01a2302f-5592-76c0-9de5-6f558ba8eb80",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104737718-k3xm1xjnnw.webp",
-            "sortOrder": 3,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -374,7 +237,31 @@
           {
             "id": "01a2302f-57d3-77a3-9fc1-f29996d6ad2e",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738113-90pmgwacf0.jpg",
-            "sortOrder": 4,
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-586d-79de-8812-b259c5672055",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738267-qnjszp8pvv.webp",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-5768-7b04-a983-4113a6bc4bcf",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738270-asfdfmqixw.webp",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2302f-5997-7dcd-ba22-7e6c71bca0ed",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/dff28be7-60ca-48bd-8247-e9375503a43a/main/1796104738684-72fak9hcfp.webp",
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -6149,7 +6036,10 @@
           "koSub": null,
           "enMain": null
         },
-        "color": null
+        "color": {
+          "primary": "#FFFFFF",
+          "secondary": "#8E7A67"
+        }
       },
       "property": {
         "name": "태안 안면도 블루아일랜드 스파 풀빌라",
