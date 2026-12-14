@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-14T08:32:47.515094485Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-14T08:36:41.723443752Z",
     "templateType": "trip_j",
     "propertyId": "09cc6dba-2b67-4d05-8e24-83ceb3f7a10e",
     "homepageId": "01a2302f-6049-7d92-b20b-d4cb65861b22"
@@ -165,6 +165,119 @@
             "id": "01a2302f-5505-789e-8ac1-38c4e83fcfae",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/6fd82626-c37d-4e4c-8a9a-09f2ccfde124/main/1796104737357-g55o0pqnuy.jpg",
             "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "4de42620-c49a-4259-981f-fe411bbe9a53",
+        "name": "공용수영장",
+        "description": "",
+        "usageGuide": "- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 20:00\n- 운영 기간: 2026년 5월 19일 ~ 2026년 9월 30일까지 예정\n※ 추후 날씨에 따라 변동 가능\n※ 수영장 애견 입수 불가\n\n[야외 워터슬라이더 & 대형수영장 안내]\n- 워터슬라이더 규모 : 10M  10M\n- 운영시간 : 10:00~7:30",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a273b0-89d8-7e7e-82d2-ffc3c291e4a6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278803-evn9sjfz9m.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8bfb-7aaf-b7d8-fb03c3e12529",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278891-uo4frczori.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8a95-794c-9cc6-93d3f247bfd6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278805-lfhfisv367.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8c8b-732c-aeab-9209884d160b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278904-p48szl0n0n.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8b1c-71c6-b4af-ca130980e341",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278882-rh3u0zgtlr.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8c90-7438-b57c-c3202b061012",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278907-3uhd9fq2jn.webp",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8c8a-78b1-b0b4-d76864a429f4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278909-vgoheh2cku.webp",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8a1b-7691-a8c5-841fa5451312",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278776-4d6njoj38k.webp",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8ad5-7f87-8046-0b8a0eec5ac8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278889-kbmfizo8kw.webp",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8a36-7f37-8be0-28618602f2be",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278796-e2wam3qp0i.webp",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-89f5-730e-ac86-76a15dcc87cf",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278809-5xlnr5rt6p.webp",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8c8a-773d-b365-9efd531ded43",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278884-7yahog2niu.webp",
+            "sortOrder": 11,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a273b0-8c93-7c26-8014-32edd1cea676",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/4de42620-c49a-4259-981f-fe411bbe9a53/main/1797237278908-ra9obie7sx.webp",
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
