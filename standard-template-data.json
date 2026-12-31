@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.11.0",
-    "generatedAt": "2026-12-22T06:33:04.483467870Z",
+    "version": "1.12.0",
+    "generatedAt": "2026-12-31T06:58:40.668164449Z",
     "templateType": "trip_j",
     "propertyId": "09cc6dba-2b67-4d05-8e24-83ceb3f7a10e",
     "homepageId": "01a2302f-6049-7d92-b20b-d4cb65861b22"
@@ -47,8 +47,8 @@
     "propertyTypes": [ ],
     "businessInfo": {
       "businessName": "이용인",
-      "businessNumber": "730922-1471816",
-      "representativeName": "이용인",
+      "businessNumber": "730922-1111111",
+      "representativeName": "",
       "businessAddress": "경기도",
       "businessPhone": "",
       "businessEmail": "ohgood1112@naver.com",
